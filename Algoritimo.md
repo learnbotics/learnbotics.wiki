@@ -64,12 +64,6 @@ Figura 2: Fluxograma da receita de ovo frito.
   <img width="460" height="700" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Figura2.png">
 </p>
 
-<sub>
-<p align="center">
-Fonte: Elaborada pelo autor.
-</p>
-</sub>
-
 <br>
 </br>
 
@@ -119,12 +113,6 @@ Figura 3: Condicional da receita do ovo frito.
   <img width="360" height="300" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Figura3.png">
 </p>
 
-<sub>
-<p align="center">
-Fonte: Elaborada pelo autor.
-</p>
-</sub>
-
 <br>
 </br>
 
@@ -144,10 +132,6 @@ Tabela 1: Operadores lógicos.
 |     E    |     Verdadeiro se todas as condições são atendidas.    |
 |    Ou    | Verdadeiro se ao menos uma das condições for atendida. |
 |  Negação |           Verdadeiro se a condição for falsa.          |
-
-<sub>
-Fonte: Elaborada pelo autor.
-</sub>
 
 <br>
 </br>
@@ -196,12 +180,6 @@ Figura 4: Condicional da receita do ovo frito.
 <p align="center">
   <img width="360" height="300" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Figura4.png">
 </p>
-
-<sub>
-<p align="center">
-Fonte: Elaborada pelo autor.
-</p>
-</sub>
 
 <br>
 </br>
