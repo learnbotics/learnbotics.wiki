@@ -116,12 +116,146 @@ Figura 3: Condicional da receita do ovo frito.
 </sub>
 
 <p align="center">
-  <img width="460" height="400" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Figura3.png">
+  <img width="360" height="300" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Figura3.png">
 </p>
 
 <sub>
 <p align="center">
 Fonte: Elaborada pelo autor.
+</p>
+</sub>
+
+<br>
+</br>
+
+Como pode ser observado na Figura 3, o comando de fritar o ovo leva a duas condições: 1. a borda estar ligeiramente dourada; 2. a gema estar cozida. Se ambas as condições forem atendidas, o fluxo do algoritmo segue para o próximo comando. Caso as condições não sejam atendidas, o fluxo retorna ao comando de fritar o ovo.
+
+No exemplo acima, além das condições, também existe um operador lógico, o operador “e”, que possibilita a utilização de mais de uma condicional. Existem alguns operadores, conforme evidencia a tabela 1:
+
+<br>
+</br>
+
+<sub>
+Tabela 1: Operadores lógicos.
+</sub>
+
+| Operador |                        Resultado                       |
+|:--------:|:------------------------------------------------------:|
+|     E    |     Verdadeiro se todas as condições são atendidas.    |
+|    Ou    | Verdadeiro se ao menos uma das condições for atendida. |
+|  Negação |           Verdadeiro se a condição for falsa.          |
+
+<sub>
+Fonte: Elaborada pelo autor.
+</sub>
+
+<br>
+</br>
+
+Além do operadores lógicos, também existem os operadores de comparação. Este tipo de operador compara um par de dados do mesmo tipo, e o resultado desta comparação pode somente ser verdadeiro ou falso. Os operadores de comparação, e seus significados, estão evidenciados na tabela 2:
+
+<br>
+</br>
+
+<sub>
+Tabela 2: Operadores de comparação.
+</sub>
+
+| Símbolo |         Nome         |                                  Definição                                 |
+|:-------:|:--------------------:|:--------------------------------------------------------------------------:|
+|    =    |        Igual a       |                     Verdadeiro se os itens forem iguais                    |
+|    ≠    |     Diferente de     |                   Verdadeiro se os itens forem diferentes                  |
+|    >    |       Maior que      |         Verdadeiro se o valor à esquerda exceder o valor à direita         |
+|    <    |       Menor que      |      Verdadeiro se o valor à esquerda for menor que o valor à direita      |
+|    ≥    | Maior que ou igual a | Verdadeiro se o valor à esquerda for maior que ou igual ao valor à direita |
+|    ≤    | Menor que ou igual a | Verdadeiro se o valor à esquerda for menor que ou igual ao valor à direita |
+
+<sub>
+Fonte: Ajuda do FileMaker Pro 14 - Operadores de comparação.
+</sub>
+<br>
+</br>
+
+  ## c. Laços de repetição:
+
+Da mesma maneira que a vida apresenta situações em que se é necessário escolher qual caminho tomar através de uma decisão, ela também apresenta situações em é preciso que a ação seja repetida. Para ser capaz de criar essas repetições nos algoritmos existem os laços de repetições, ou também conhecidos como loops.
+
+Ao se criar um loop num algoritmo, o procedimento iria repetir eternamente? A resposta é não, de acordo com Medina (2006) esses procedimentos não são repetidos eternamente, mas se encerram quando o objetivo é atingido. E esse objetivo a ser alcançado, nada mais é do que uma condicional.
+
+Um exemplo de laço de repetição é a própria condicional existente na receita do ovo frito, como pode ser visto na figura 4 abaixo.
+
+<br>
+</br>
+
+<sub>
+<p align="center">
+Figura 4: Condicional da receita do ovo frito.
+</p>
+</sub>
+
+<p align="center">
+  <img width="360" height="300" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Figura4.png">
+</p>
+
+<sub>
+<p align="center">
+Fonte: Elaborada pelo autor.
+</p>
+</sub>
+
+<br>
+</br>
+
+Como pode ser visto o fluxo da receita segue até encontrar as condicionais: 1. a borda estar ligeiramente dourada; 2. a gema estar cozida. Caso algumas das condições não seja atendida o fluxo retorna para o comando de fritar o ovo, até que ambas as condições sejam atendidas, assim,  indicando que há uma repetição neste algoritmo.
+
+  ## d. Laços de repetição:
+
+Até então foi visto apenas variáveis simples, de apenas uma dimensão, porém existem problemas em que a variável simples não é o suficiente para resolver-los. Imagine um estacionamento de um shopping center, e que cada carro estacionado seja uma variável,  a quantidade de variáveis seria enorme, tornando inviável o algoritmo.
+
+Problemas como o do estacionamento são tratados por meio do uso de variáveis compostas. Segundo  Medina (2006) tais variáveis podem representar um conjunto de valores ao mesmo tempo. É uma forma de manipular conjuntos e coleções de dados. Esses tipos de variáveis recebem diversos nomes, como:  variáveis indexadas, variáveis compostas, variáveis subscritas, arranjos, vetores, matrizes, tabelas em memória ou arrays (do inglês) (Manzano, 2010).
+
+As variáveis compostas se dividem em duas categorias, as unidimensionais (vetores) e as bidimensionais (matrizes). Um exemplo de vetor é a lista de uma turma da escola, em que cada aluno recebe um número, e o professor utiliza os vetores para dar as notas aos alunos de acordo com a ordem de chamada, como  pode ser visto na figura 5.
+
+<br>
+</br>
+
+<sub>
+<p align="center">
+Figura 5: Vetor de notas.
+</p>
+</sub>
+
+<p align="center">
+  <img width="360" height="100" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Figura5.png">
+</p>
+
+<sub>
+<p align="center">
+Fonte: Medina (2006)
+</p>
+</sub>
+
+<br>
+</br>
+
+Já um exemplo de uma variável composta bidimensional é o tabuleiro de xadrez em que cada posição no tabuleiro possui um valor na horizontal e outro na vertical e para localizar a peça é necessário indicar em qual coordenada ela está, por exemplo o rei preto, esta peça está na coordenada (d8), na linha número 8 e na coluna d, como está evidenciado na figura 6.
+
+<br>
+</br>
+
+<sub>
+<p align="center">
+Figura 6: Tabuleiro de xadrez.
+</p>
+</sub>
+
+<p align="center">
+  <img width="360" height="360" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Figura6.png">
+</p>
+
+<sub>
+<p align="center">
+Fonte: Jogar Xadrez - Regras do Xadrez 1
 </p>
 </sub>
 
