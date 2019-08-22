@@ -81,9 +81,9 @@ Com essa representação é possível visualizar de maneira rápida e fácil cad
 # Lógica de programação:
   ## a. O que é uma variável:
 
-Antes de definir o que é uma variável deve-se entender que computadores têm com uma de suas principais funções a manipulação de informações (Medina, 2006). Um tipo de informação manipulada pelo o computador são os dados, que são informações a ser processadas.
+Antes de definir o que é uma variável deve-se entender que computadores têm com uma de suas principais funções a manipulação de informações. Um tipo de informação manipulada pelo o computador são os dados, que são informações a ser processadas.
 
-O computador é uma ferramenta e não consegue diferenciar os tipos de dados que existem. Segundo Manzano (2010) os dados podem ser caracterizados em três tipos:
+O computador é uma ferramenta e não consegue diferenciar os tipos de dados que existem. Os dados podem ser caracterizados em três tipos:
 * Numéricos (inteiros e reais);
 * Caracteres;
 * Lógicos.
@@ -97,7 +97,7 @@ A diferença entre os dados numéricos e os dados caracteres é que os dados num
 
 Os dados lógicos carregam valores de verdadeiro ou falso, podendo somente representar um dos dois valores. Este tipo de dado é comumente chamado de Booleana.
 
-Sabendo o que são dados e quais os seus tipos, é possível conceituar o que é uma variável. Manzano (2010) descreve variável como tudo que está sujeito a variações, que é instável, incerto e inconsistente. E, a depender do programa com que se está lidando, a quantidade de informação pode ser elevada, e por esta razão, os dados a ser processados são bastante variáveis.
+Sabendo o que são dados e quais os seus tipos, é possível conceituar o que é uma variável. Variável é tudo aquilo que está sujeito a variações, que é instável, incerto e inconsistente. E, a depender do programa com que se está lidando, a quantidade de informação pode ser elevada, e por esta razão, os dados a ser processados são bastante variáveis.
 
 Para um dado se tornar uma variável este precisa ser armazenado num espaço da memória do computador.  Imagine um armário com algumas gavetas, sendo que cada gaveta comporta apenas um item; analogicamente, este armário seria a memória e o item o dado a ser armazenado. Contudo, se este item armazenado em alguma gaveta não for identificado adequadamente, posteriormente, quando for necessário realizar alguma ação sobre ele, o computador não saberá em qual “gaveta” o item está. Assim, não conseguirá realizar a ação.
 
@@ -180,7 +180,7 @@ Fonte: Ajuda do FileMaker Pro 14 - Operadores de comparação.
 
 Da mesma maneira que a vida apresenta situações em que se é necessário escolher qual caminho tomar através de uma decisão, ela também apresenta situações em é preciso que a ação seja repetida. Para ser capaz de criar essas repetições nos algoritmos existem os laços de repetições, ou também conhecidos como loops.
 
-Ao se criar um loop num algoritmo, o procedimento iria repetir eternamente? A resposta é não, de acordo com Medina (2006) esses procedimentos não são repetidos eternamente, mas se encerram quando o objetivo é atingido. E esse objetivo a ser alcançado, nada mais é do que uma condicional.
+Ao se criar um loop num algoritmo, o procedimento iria repetir eternamente? A resposta é não, de acordo com esses procedimentos não são repetidos eternamente, mas se encerram quando o objetivo é atingido. E esse objetivo a ser alcançado, nada mais é do que uma condicional.
 
 Um exemplo de laço de repetição é a própria condicional existente na receita do ovo frito, como pode ser visto na figura 4 abaixo.
 
@@ -212,7 +212,7 @@ Como pode ser visto o fluxo da receita segue até encontrar as condicionais: 1. 
 
 Até então foi visto apenas variáveis simples, de apenas uma dimensão, porém existem problemas em que a variável simples não é o suficiente para resolver-los. Imagine um estacionamento de um shopping center, e que cada carro estacionado seja uma variável,  a quantidade de variáveis seria enorme, tornando inviável o algoritmo.
 
-Problemas como o do estacionamento são tratados por meio do uso de variáveis compostas. Segundo  Medina (2006) tais variáveis podem representar um conjunto de valores ao mesmo tempo. É uma forma de manipular conjuntos e coleções de dados. Esses tipos de variáveis recebem diversos nomes, como:  variáveis indexadas, variáveis compostas, variáveis subscritas, arranjos, vetores, matrizes, tabelas em memória ou arrays (do inglês) (Manzano, 2010).
+Problemas como o do estacionamento são tratados por meio do uso de variáveis compostas. Tais variáveis podem representar um conjunto de valores ao mesmo tempo. É uma forma de manipular conjuntos e coleções de dados. Esses tipos de variáveis recebem diversos nomes, como:  variáveis indexadas, variáveis compostas, variáveis subscritas, arranjos, vetores, matrizes, tabelas em memória ou arrays (do inglês).
 
 As variáveis compostas se dividem em duas categorias, as unidimensionais (vetores) e as bidimensionais (matrizes). Um exemplo de vetor é a lista de uma turma da escola, em que cada aluno recebe um número, e o professor utiliza os vetores para dar as notas aos alunos de acordo com a ordem de chamada, como  pode ser visto na figura 5.
 
