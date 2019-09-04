@@ -1,6 +1,6 @@
 
-# Algoritimo:
-  ## a. Definição:
+
+  ## a. Definição
   Algoritmo não é um conceito atrelado somente à computação. Este termo também é bastante usado em outras áreas como engenharia e administração, por exemplo. Desta mesma maneira existem algumas definições:
   * Um procedimento passo a passo para a solução de um problema;
   * Uma sequência detalhada de ações a serem executadas para realizar alguma tarefa.
