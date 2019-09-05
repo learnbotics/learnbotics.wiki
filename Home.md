@@ -6,7 +6,7 @@ Aqui você vai encontrar todos os materiais necessários para iniciar seus estud
 * Introdução à Robótica nos dias de hoje _(e alguns conceitos básicos!)_;
 * Ligando a Raspberry Pi;
 * Uma conversa sobre o _ROS_;
-* Uma rápida conversa sobre atuação;
+* [Uma rápida conversa sobre atuação](https://github.com/leo5on/Learnbotics/wiki/Dynamixels-%231)
 * Ligando _(e controlando!)_ seus Dynamixels;
 * Apresentando seus _scripts_ de Cinemática;
 * Uma rápida conversa sobre Visão Computacional _(e uma introdução ao OpenCV!)_;
