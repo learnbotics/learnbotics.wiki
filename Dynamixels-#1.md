@@ -20,5 +20,8 @@ Um motor elétrico recebe uma ordem em forma de eletricidade e **_atua_** rodand
 O freio do nosso carro funciona como um atuador mecânico acionado por comando hidraulico. 
 
 Mas o que é isso? Quando o motorista pisa no pedal do freio, ele na verdade esta aplicando uma pressão em um líquido que fica nas mangueiras de freio. Esse líquido então pressiona a presilha de freio no disco, diminuindo assim a velocidade de giro da roda. Podemos dizer que o freio converte um estímulo hidráulico em um estímulo mecânico.
-* Manivela do vidro do carro
+* Atuador pneumático 
 
+![Fonte: Soluções Industriais](https://www.solucoesindustriais.com.br/images/produtos/imagens_10255/p_atuador-rotativo-pneumatico-preco_10255_47461_25.jpg)
+
+O atuador pneumático da imagem acima faz, exatamente, o que parece pelo nome, ele converte um impulso pneumático (ar comprimido) em movimento mecânico. Basicamente o ar pressurizado entra na câmara e empurra a haste para frente.
