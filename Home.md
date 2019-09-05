@@ -5,7 +5,6 @@ Aqui você vai encontrar todos os materiais necessários para iniciar seus estud
 * O que é um robô;
 * Introdução à Robótica nos dias de hoje _(e alguns conceitos básicos!)_;
 * Ligando a Raspberry Pi;
-* Rápido Tutorial sobre o _Terminal_ da sua Raspberry Pi;
 * Uma conversa sobre o _ROS_;
 * Uma rápida conversa sobre atuação;
 * Ligando _(e controlando!)_ seus Dynamixels;
