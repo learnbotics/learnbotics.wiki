@@ -1,4 +1,24 @@
 # _Uma rápida conversa sobre atuadores_
 
 ## **O que são ?**
-Fazendo uma rápida pesquisa pela internet do que são atuadores, provavelmente você irá se deparar com a página da Wikipedia que diz que "Atuador é um elemento que produz movimento, atendendo a comandos que podem ser manuais, eléctricos ou mecânicos." Essa definição é boa, mas vamos 
+Fazendo uma rápida pesquisa pela internet do que são atuadores, provavelmente você irá se deparar com a página da Wikipedia que diz que "Atuador é um elemento que produz movimento, atendendo a comandos que podem ser manuais, eléctricos ou mecânicos." Essa definição é boa, mas vamos um pouco mais além.
+
+Um atuador nada mais é que um elemento que recebe um comando e executa uma ação, ele recebe uma ordem e **_atua_** sobre alguma coisa. Essa ordem ela pode vir de diversas maneiras, como por exemplo, uma corrente elétrica, ou ainda, um empurrão (estímulo mecânico), entre outras.
+
+Mas ficar lendo coisas parece muito uma consulta ao dicionário, então por isso logo abaixo você vai encontrar alguns exemplos de atuadores para entender melhor do que discutimos agora.
+
+## **Alguns exemplos** 
+* Motor Elétrico
+
+![Fonte: Paraíso das Bombas](https://blog.paraisodasbombas.com.br/wp-content/uploads/2017/03/entenda-o-giro-do-motor-eletrico-e-aprenda-a-inverter-a-rotacao-750x410.jpeg)
+
+Um motor elétrico recebe uma ordem em forma de eletricidade e **_atua_** rodando o seu eixo. Podemos dizer de uma forma mais técnica que o motor elétrico _converte_ energia elétrica em energia mecânica.
+* Freio do carro
+
+![Fonte: Cpfabbri](https://cpfabbri.com.br/wp-content/uploads/2017/08/freio-do-carro.jpg)
+
+O freio do nosso carro funciona como um atuador mecânico acionado por comando hidraulico. 
+
+Mas o que é isso? Quando o motorista pisa no pedal do freio, ele na verdade esta aplicando uma pressão em um líquido que fica nas mangueiras de freio. Esse líquido então pressiona a presilha de freio no disco, diminuindo assim a velocidade de giro da roda. Podemos dizer que o freio converte um estímulo hidráulico em um estímulo mecânico.
+* Manivela do vidro do carro
+
