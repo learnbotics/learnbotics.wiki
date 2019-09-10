@@ -11,7 +11,7 @@ As vezes estamos tão acostumados com o mundo a nossa volta que não reconhecemo
 Talvez, assim como eu, você pensou isso é uma placa de pare. Porém, qual foi o motivo da fácil identificação dela? provavelmente a palavra **"PARE"** tenha sido decisiva, mas e para pessoas que não sabem ler? Podemos dizer que foi a geometria ou possivelmente a cor, depende de cada pessoa e como foram as experiências dela em relação a placas desse tipo. 
 
 A palavra PARE, a geometria ou a cor são consideradas **características**, (ou do inglês _features_), da placa. Essas **_features_** são como nosso cérebro identifica a placa PARE. Ou seja, as **_features_** são o que difere a placa para das outras infinitas placas existentes no mundo. 
-
+## Como a identificação acontece?
 Vamos nos debruçar mais sobre como essa identificação acontece no nosso cerébro? Geralmente quando vemos a placa PARE, logo pensamos: " a palavra pare é um verbo e isso remete que devo parar, a cor vermelha me chama a atenção e por estar na geometria de um octagono, posto perto de uma via, eu posso considera-la uma placa. Legal né? Quando paramos para pensar como identificamos tudo que nós vemos e como pensamos nisso, vemos que o mundo ao nosso redor e nossas experiências nos enfluenciam na identificação de objetos, pessoas etc.
 
 Agora, será que você consegue identificar essas placas abaixo?
@@ -26,5 +26,6 @@ Talvez você conheça alguma dessas placas acima, porém, vamos imaginar que nã
 
 Agora você deve estar se perguntando, qual é o sentido dessa filosofia toda de como identificamos imagens e suas características. Bom, você acha que os computadores, robôs ou sistemas autonômos usam técnicas diferentes? 
 
-Vamos continuar nosso estudo de visão apresentando o OPENCV (_Open Source Computer Vision Library_), uma grande biblioteca multiplataforma, totalmente open source, para o desenvolvimento de aplicativos na área de Visão computacional. Está ansioso pelo conhecimento? 
+## Conclusão
+Agora você já deu um primeiro passo para o mundo da visão, nós vamos continuar nosso estudo de visão apresentando o OPENCV (_Open Source Computer Vision Library_), uma grande biblioteca multiplataforma, totalmente open source, para o desenvolvimento de aplicativos na área de Visão computacional. Está ansioso pelo conhecimento? 
 
