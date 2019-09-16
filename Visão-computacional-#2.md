@@ -15,7 +15,8 @@ Agora, vamos pensar em um robô, robôs de maneira geral utilizam sensores para 
 <p align="center">
   <img width="800" height="460" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/tipos-de-camera-fundo.jpg">
 </p>
-
+Perceba que uma destas câmeras se chamam RGB, você já se perguntou qual o motivo deste nome? RGB vem de _Red_ _Green_ e _Blue_, ou seja, estas câmeras enxergam o mundo utilizando estas três cores principais. ** É importante saber disso! **
+#### Exemplos de visão na robótica
 Com a habilidade de "ver" robôs ganham a aptidão de **identificar** e **aferir** objetos, lugares etc, conseguindo assim uma possível autonomia. Fazendo uma pequena pesquisa podemos encontrar diversas aplicações de visão computacional em robôs de maneira geral.
 *  [Braço robótico identificando cores e separando objetos a partir da sua cor.](https://www.youtube.com/watch?v=sob2mWHkQGg)
 * [Robô treinando identificação de objetos](https://youtu.be/eT-2v6-xoSs)
