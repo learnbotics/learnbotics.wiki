@@ -6,7 +6,7 @@ Na página [Visão computacional #2](https://github.com/leo5on/Learnbotics/wiki/
 <p align="center">
   <img width="800" height="600" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/red.png">
 </p>
-Esta imagem esta segmentada em **Quatro** janelas, que vamos identificar de 1 a 4 da esquerda para a direita, certo? Abaixo segue o código:
+Esta imagem esta segmentada em **quatro** janelas, que vamos identificar de 1 a 4 da esquerda para a direita, certo? Vamos apresentar o código agora, não se desespere, mais abaixo há a explicação detalhada de cada linha! Segue o código:
 
 ```
 #!/usr/bin/env python
@@ -68,7 +68,7 @@ cap.release()
 cv2.destroyAllWindows()
 
 ```
-Este código, em resumo apresenta a segmentação de cores e tratamento de imagens, tudo foi adaptado de [Tutoriais](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_table_of_contents_imgproc/py_table_of_contents_imgproc.html) que podem ser encontrados no OpenCV, não deixe de procurar, seja curioso.
+Este código, em resumo apresenta a **segmentação de cores e tratamento de imagens**, tudo foi adaptado de [Tutoriais](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_table_of_contents_imgproc/py_table_of_contents_imgproc.html) que podem ser encontrados no OpenCV, não deixe de procurar, **seja curioso.**
 
 ### Entendendo o código
 Não se desespere!! Vamos juntos nesta aventura do conhecimento. 
