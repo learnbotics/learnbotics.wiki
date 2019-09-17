@@ -127,11 +127,11 @@ chmod +x redfilter.py
 Para rodar, apenas escreva:
 ``` python redfilter.py```
 
-**EAE, funcionou?** Caso aconteça algum imprevisto, lembre-se pesquise!
+**EAE, funcionou?** Caso aconteça algum imprevisto, lembre-se, pesquise!
 
 ## Agora você exercitando:
 Agora que você já sabe segmentar a cor vermelha, tente com outras cores! **Como dica**, tente procurar outros exemplos na internet, se lembre dos links que disponibilizamos aqui!
 ## Conclusão:
-Você teve uma breve apresentação sobre o OpenCV e uma das suas aplicações, próximo tutorial vamos apresentar ARUCOS e como identifica-los! Eles serão importantes para o desafio final, fique ligado!
+Você teve uma breve apresentação sobre o OpenCV e uma das suas aplicações, próximo tutorial vamos apresentar **ARUCOS** e como identifica-los! Eles serão importantes para o desafio final, fique ligado!
 
 
