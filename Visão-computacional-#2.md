@@ -5,18 +5,18 @@ Se você passou pelo tópico [visão computacional #1](https://github.com/leo5on
 #### Pequenos exemplos de visão:
 Bom, antes de partimos para exemplos em robôs, vamos pensar no nosso dia a dia. Quando vamos pegar um ônibus, como sabemos exatamente qual devemos pegar? Geralmente identificamos o número ou o nome na frente (você pode usar outras tecnicas de identificação de ônibus, sem problema), e isso é uma função da nossa visão.
 
-Agora, vamos pensar em um robô, robôs de maneira geral utilizam sensores para enxergar o mundo, existem diversos tipos de sensores, mas vamos apenas nos concentrar em visão por enquanto.Em seres humanos, os sensores óticos são os olhos, dos robôs são câmeras, destas existem diversos tipos, as mais comuns na robótica são:
+Agora, vamos pensar em um robô, robôs de maneira geral utilizam sensores para enxergar o mundo, existem diversos tipos de sensores, mas vamos apenas nos concentrar em visão por enquanto. Nós seres humanos, enxergamos o mundo a partir dos nossos olhos, já os robôs são a partir das câmeras, destas existem diversos tipos, as mais comuns na robótica são:
 * Câmeras RGB (cor);
 * Câmeras de calor;
 * Câmera Hiperespectral;
 * Camera de profundidade.
 
-* Câmeras
 
 <p align="center">
   <img width="800" height="460" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/tipos-de-camera-fundo.jpg">
 </p>
-Perceba que uma destas câmeras se chamam RGB, você já se perguntou qual o motivo deste nome? RGB vem de (_red_), (_green_) e (_blue_) ou seja, estas câmeras enxergam o mundo utilizando estas três cores principais.  (**É importante saber disso!**)
+
+Perceba que uma destas câmeras se chamam RGB, você já se perguntou qual o motivo deste nome? RGB vem de _Red_, _Green_ e _Blue_ ou seja, estas câmeras enxergam o mundo utilizando estas três cores principais.  (**É importante saber disso!**)
 
 #### Exemplos de visão na robótica
 Com a habilidade de "ver" robôs ganham a aptidão de **identificar** e **aferir** objetos, lugares etc, conseguindo assim uma potêncial autonomia. Fazendo uma pequena pesquisa podemos encontrar diversas aplicações de visão computacional em robôs de maneira geral.
@@ -24,9 +24,10 @@ Com a habilidade de "ver" robôs ganham a aptidão de **identificar** e **aferir
 * [Robô treinando identificação de objetos](https://youtu.be/eT-2v6-xoSs)
 * [Honda asimo e sua identificação do ambiente.](https://www.youtube.com/watch?v=QdQL11uWWcI)
 
-Legal estes exemplos né? Sabia que **você consegue** fazer tudo isso? COMO? Vamos te apresentar a **ferramenta** para isso, logo abaixo:# 
+Legal estes exemplos né? Sabia que **você consegue** fazer tudo isso? COMO? Vamos te apresentar a **ferramenta** para isso, logo abaixo:
+ 
 ## O que é o OpenCV?
-[OpenCV](https://opencv.org/) (_Open Source Computer Vision Library_) é um conjunto de bibliotecas multiplataforma open source, totalmente livre ao uso acadêmico e comercial, para o desenvolvimento de aplicativos na área de Visão computacional. Dê uma pesquisada no [Site](https://opencv.org/) e deixe a sua curiosidade fluir, provávelmente você encontrará aplicações que não imaginava para visão computacional.
+[OpenCV](https://opencv.org/) (_Open Source Computer Vision Library_) é um conjunto de bibliotecas multiplataforma open source, totalmente livre ao uso acadêmico e comercial, para o desenvolvimento de aplicativos na área de Visão computacional. Dê uma pesquisada no [Site](https://opencv.org/) e deixe a sua curiosidade fluír, provávelmente você encontrará aplicações que não imaginava para visão computacional.
  
 ### Exemplo prático
 Você se lembra do primeiro vídeo, do braço robótico que identificava objetos pela cor? Não vamos fazer um braço robótico que faz a mesma coisa que o do vídeo, porém, vamos segmentar cores. 
