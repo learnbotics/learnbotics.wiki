@@ -27,5 +27,5 @@ Talvez você conheça alguma dessas placas acima, porém, vamos imaginar que nã
 Agora você deve estar se perguntando, qual é o sentido dessa filosofia toda de como identificamos imagens e suas características. Bom, você acha que os computadores, robôs ou sistemas autonômos usam técnicas diferentes? 
 
 ## Conclusão
-Agora você já deu um primeiro passo para o mundo da visão, nós vamos continuar nosso estudo de visão apresentando o OPENCV (_Open Source Computer Vision Library_), uma grande biblioteca multiplataforma, totalmente open source, para o desenvolvimento de aplicativos na área de Visão computacional. Está ansioso pelo conhecimento? Vamos para o (próximo capitulo da nossa viagem)[https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%232]
+Agora você já deu um primeiro passo para o mundo da visão, nós vamos continuar nosso estudo de visão apresentando o OPENCV (_Open Source Computer Vision Library_), uma grande biblioteca multiplataforma, totalmente open source, para o desenvolvimento de aplicativos na área de Visão computacional. Está ansioso pelo conhecimento? Vamos para o [próximo capitulo da nossa viagem](https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%232)
 
