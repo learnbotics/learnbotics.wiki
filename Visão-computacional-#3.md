@@ -6,7 +6,9 @@ Na página [Visão computacional #2](https://github.com/leo5on/Learnbotics/wiki/
 <p align="center">
   <img width="800" height="600" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/red.png">
 </p>
-Esta imagem esta segmentada em **quatro** janelas, que vamos identificar de 1 a 4 da esquerda para a direita, certo? Vamos apresentar o código agora, não se desespere, mais abaixo há a explicação detalhada de cada linha! Segue o código:
+
+
+Esta imagem esta segmentada em **quatro** janelas, que vamos identificar de 1 a 4 da esquerda para a direita, certo? Vamos apresentar o código agora, **não** se desespere, mais abaixo há a **explicação detalhada** de cada linha! Segue o código:
 
 ```
 #!/usr/bin/env python
@@ -72,7 +74,7 @@ Este código, em resumo apresenta a **segmentação de cores e tratamento de ima
 
 ### Entendendo o código
 Não se desespere!! Vamos juntos nesta aventura do conhecimento. 
-Perceba que no inicio do código temos os imports, que nada mais são funções para importar bibliotecas. A que devemos prestar atenção por agora é:
+Perceba que no inicio do código temos os imports, que nada mais são funções para **importar bibliotecas**. A que devemos prestar atenção por agora é:
 ```import cv2```
 Com esse comando, estamos importando todas as bibliotecas do OpenCV 2.
 ```
@@ -80,13 +82,13 @@ Com esse comando, estamos importando todas as bibliotecas do OpenCV 2.
     imagem = cv2.bitwise_not(frame)
     kernel = np.ones((5,5),np.uint8)
 ```
-Na linha 16 a 18 temos esta conversão de RGB para BGR, você se lembra que as câmeras RGB enxergam o mundo com estas três cores? O OpenCV utiliza o formato BGR, por isso, precisamos converter para este formato.
+Na linha 16 a 18 temos esta conversão de RGB para BGR, você se lembra que as câmeras RGB **enxergam** o mundo com estas três cores? O OpenCV utiliza o formato BGR, por isso, precisamos converter para este formato.
 
 ```
     # Convertendo BGR para HSV
     hsv = cv2.cvtColor(imagem, cv2.COLOR_BGR2HSV) 
 ``` 
-Na linha 21 temos uma conversão de BGR para HSV, "UÉ, O OPENCV NÃO TRABALHA APENAS COM BGR?", sim, porém, para a identificação da cor vermelha, é melhor se trabalhar com HSV (_hue, saturation, value_), por ser tornar mais fácil a identificação da cor.
+Na linha 21 temos uma conversão de BGR para HSV, "UÉ, O OPENCV NÃO TRABALHA APENAS COM BGR?", sim, porém, para a identificação da cor vermelha, é melhor se trabalhar com HSV (_hue, saturation, value_), por ser tornar mais fácil a **identificação** da cor.
 
 ```     
     # Definindo o range da cor vermelha em HSV
@@ -100,12 +102,12 @@ Nas linhas 24 e 25 estamos definindo o range de cor vermelha. **Ficou meio confu
     #Identificação e segmentação de edges
     edges = cv2.Canny(frame,100,200)
 ```
-Na linha 28 temos a função ```cv2.Canny```, esta função identifica e segmenta os edges, o resultado disso pode ser visto na janela 02. Caso queira se aprofundar mais, segue o [link dos tutoriais](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_contours/py_contours_begin/py_contours_begin.html)
+Na linha 28 temos a função ```cv2.Canny```, esta função **identifica** e **segmenta** os _edges_ (arestas), o resultado disso pode ser visto na janela 02. Caso queira se aprofundar mais, segue o [link dos tutoriais](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_contours/py_contours_begin/py_contours_begin.html)
 ```
     # Threshold de HSV para apenas pegar vermelho
     mask = cv2.inRange(hsv, lower_red, upper_red)
 ```
-Na linha 31 temos a função ```cv2.inRange``` que aplica os ranges que escolhemos na imagem segmentando assim apenas o vermelho.
+Na linha 31 temos a função ```cv2.inRange``` que aplica os ranges que **escolhemos** na imagem segmentando assim apenas o vermelho.
  
 ```
     #Utilização de tratamento de imagem - Opening
