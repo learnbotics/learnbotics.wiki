@@ -1,6 +1,7 @@
 # Uma rápida conversa sobre visão computacional.
 ## Para que usar visão computacional?
 Se você passou pelo tópico [visão computacional #1](https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%231#uma-r%C3%A1pida-conversa-sobre-vis%C3%A3o-computacional), você já sabe o que é visão, como nós (e os robôs) identificamos objetos, pessoas etc. Porém, você já se perguntou para que serve essa identificação no mundo da robótica?
+
 #### Pequenos exemplos de visão:
 Bom, antes de partimos para exemplos em robôs, vamos pensar no nosso dia a dia. Quando vamos pegar um ônibus, como sabemos exatamente qual devemos pegar? Geralmente identificamos o número ou o nome na frente (você pode usar outras tecnicas de identificação de ônibus, sem problema), e isso é uma função da nossa visão.
 
@@ -15,7 +16,7 @@ Agora, vamos pensar em um robô, robôs de maneira geral utilizam sensores para 
 <p align="center">
   <img width="800" height="460" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/tipos-de-camera-fundo.jpg">
 </p>
-Perceba que uma destas câmeras se chamam RGB, você já se perguntou qual o motivo deste nome? RGB vem de _Red_ _Green_ e _Blue_, ou seja, estas câmeras enxergam o mundo utilizando estas três cores principais.  **É importante saber disso!** 
+Perceba que uma destas câmeras se chamam RGB, você já se perguntou qual o motivo deste nome? RGB vem de (_red_), (_green_) e (_blue_) ou seja, estas câmeras enxergam o mundo utilizando estas três cores principais.  (**É importante saber disso!**)
 
 #### Exemplos de visão na robótica
 Com a habilidade de "ver" robôs ganham a aptidão de **identificar** e **aferir** objetos, lugares etc, conseguindo assim uma potêncial autonomia. Fazendo uma pequena pesquisa podemos encontrar diversas aplicações de visão computacional em robôs de maneira geral.
