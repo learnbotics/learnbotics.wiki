@@ -3,12 +3,12 @@
 ## Nós usamos visão computacional?
 As vezes estamos tão acostumados com o mundo a nossa volta que não reconhecemos coisas fenomenais ao nosso redor. Por exemplo, quando você está caminhando e vê algumas figuras, placas, pessoas, todas estas imagens transcrevem **informações** para você. Vamos fazer um pequeno teste? Observe a imagem abaixo, e pense o que ela trás de informações ou significados para você.
 
-* Placa Pare
+
 <p align="center">
   <img width="460" height="460" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/zoom-pare1.jpg">
 </p>
 
-Talvez, assim como eu, você pensou isso é uma placa de pare. Porém, qual foi o motivo da fácil identificação dela? provavelmente a palavra **"PARE"** tenha sido decisiva, mas e para pessoas que não sabem ler? Podemos dizer que foi a geometria ou possivelmente a cor, depende de cada pessoa e como foram as experiências dela em relação a placas desse tipo. 
+Talvez, assim como eu, você pensou isso é uma placa de pare. Porém, qual foi o motivo da fácil identificação dela? provavelmente a palavra **"PARE"** tenha sido decisiva, mas e para pessoas que não sabem ler? Podemos dizer que foi a geometria ou possivelmente a cor, depende de cada pessoa e como foram as experiências dela em relação a placas desse tipo. No caso da cor, você sabia que o **vermelho** é um **padrão** internacional que representa **perigo**? Ele pode ser visto numa distância maior distância que o resto das outras cores.
 
 A palavra PARE, a geometria ou a cor são consideradas **características**, (ou do inglês _features_), da placa. Essas **_features_** são como nosso cérebro identifica a placa PARE. Ou seja, as **_features_** são o que difere a placa para das outras infinitas placas existentes no mundo. 
 ## Como a identificação acontece?
