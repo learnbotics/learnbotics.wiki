@@ -88,7 +88,7 @@ Na linha 16 a 18 temos esta conversão de RGB para BGR, você se lembra que as c
     # Convertendo BGR para HSV
     hsv = cv2.cvtColor(imagem, cv2.COLOR_BGR2HSV) 
 ``` 
-Na linha 21 temos uma conversão de BGR para HSV, "UÉ, O OPENCV NÃO TRABALHA APENAS COM BGR?", sim, porém, para a identificação da cor vermelha, é melhor se trabalhar com HSV (_hue, saturation, value_), por ser tornar mais fácil a **identificação** da cor.
+Na linha 21 temos uma conversão de BGR para HSV, "UÉ, O OPENCV NÃO TRABALHA APENAS COM BGR?", **não** isso é um conceito falho. Eles trabalham com BGR pois quando lançaram o OpenCV a grande maioria das câmeras utilizavam BGR. Para a identificação da cor vermelha, é melhor se trabalhar com HSV (_hue, saturation, value_), por ser tornar mais fácil a **identificação** da cor.
 
 ```     
     # Definindo o range da cor vermelha em HSV
