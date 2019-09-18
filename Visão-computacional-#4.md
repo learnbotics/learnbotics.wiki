@@ -42,4 +42,80 @@ Imagem da pose
 
 # Exercitando
 
-Vamos agora identificar um Aruco!!
+Vamos agora identificar um Aruco!! Abaixo segue o código. **Não** se preocupe se não entender inicialmente, iremos explica-lo.
+
+```
+
+import sys
+import numpy as np
+import cv2
+# Capturando o video
+cap = cv2.VideoCapture(0)
+
+# Dicionário dos arucos------------------------------------------
+
+#dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_5X5_1000)
+dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_6X6_250)
+#dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_ARUCO_ORIGINAL)
+
+# ---------------------------------------------------------------
+
+while(True):
+    # Pegando frame por frame
+    ret, frame = cap.read()
+    # Aplicando filtro de cinza
+    gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+    # Utilizando a função de identificar arucos
+    res = cv2.aruco.detectMarkers(gray, dictionary)
+    
+    # Lógica para desenhar o ID e o corner principal
+    if len(res[0]) > 0:
+        cv2.aruco.drawDetectedMarkers(frame,res[0],res[1])
+
+    cv2.namedWindow('frame', cv2.WINDOW_NORMAL)
+    cv2.imshow('frame',frame)
+
+    if cv2.waitKey(1) & 0xFF == ord('q'):
+        break
+
+cap.release()
+cv2.destroyAllWindows()
+
+#%%
+
+```
+#### Explicando:
+
+
+```
+#dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_5X5_1000)
+dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_6X6_250)
+#dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_ARUCO_ORIGINAL)
+``` 
+Na linha 10 a 12 temos os dicionários de arucos, estes dicionários remetem aos arucos e suas famílias. Por exemplo, o cv2.aruco.dict_6x6 tem todos os arucos da família 6x6.
+
+``` 
+    res = cv2.aruco.detectMarkers(gray, dictionary)
+```
+Na linha 22 apresenta uma função cv2.aruco que utiliza um objeto detectMarkers, ele identifica os arucos a partir do dicionário.
+
+```
+    if len(res[0]) > 0:
+        cv2.aruco.drawDetectedMarkers(frame,res[0],res[1])
+```
+Na linha 25 a 26 temos um condicional que se ele identificar um aruco ele deve desenhar o corner principal e o ID do aruco.
+
+### Rodando o código
+Vamos colocar para **funcionar**? Faça uma cópia do programa e salve como aruco_vision.py no seu workspace. Se lembre de dar o comando para torna-lo executável:
+```
+chmod +x aruco_vision.py
+```
+Para rodar, apenas escreva: ```python aruco_vision.py```
+
+**Eai, funcionou? Caso tenha um emprevisto, lembre-se **pesquise**!
+
+### Agora você exercitando:
+Agora que você já sabe identificar **Arucos**, crie uma lógica que tire uma foto após identificar o Aruco! Como dica, tente procurar outros exemplos na internet, se lembre dos links que disponibilizamos aqui!
+
+## Conclusão
+Você teve uma breve apresentação sobre o OpenCV  e marcos fiduciais, agora você sabe muito mais sobre visão computacional do que a maioria das pessoas. Saiba que isso é muita coisa, fique feliz!!
