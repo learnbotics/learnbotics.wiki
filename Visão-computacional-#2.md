@@ -28,9 +28,17 @@ Legal estes exemplos né? Sabia que **você consegue** fazer tudo isso? COMO? Va
  
 ## O que é o OpenCV?
 [OpenCV](https://opencv.org/) (_Open Source Computer Vision Library_) é um conjunto de bibliotecas multiplataforma open source, totalmente livre ao uso acadêmico e comercial, para o desenvolvimento de aplicativos na área de Visão computacional. Dê uma pesquisada no [Site](https://opencv.org/) e deixe a sua curiosidade fluír, provávelmente você encontrará aplicações que não imaginava para visão computacional.
+
+### Instalando o OpenCV
+Caso você tenha adquirido o nosso kit, ele já vem **instalado**, porém, caso não o tenha, você pode seguir estes **tutoriais** para a instalação:
+* [**Ubuntu**](https://pypi.org/project/opencv-python/)
+* [**Windows**](https://www.learnopencv.com/install-opencv3-on-windows/)
+* [**MAC**](https://www.learnopencv.com/install-opencv3-on-macos/)
+
+Caso não consiga instala-lo, pesquise em outras fontes! Ou fale com a gente.
  
-### Exemplo prático
-Você se lembra do primeiro vídeo, do braço robótico que identificava objetos pela cor? Não vamos fazer um braço robótico que faz a mesma coisa que o do vídeo, porém, vamos segmentar cores. 
+## Exemplo prático
+Você se lembra do primeiro vídeo, do braço robótico que identificava objetos pela cor? ~Não vamos fazer um braço robótico que faz a mesma coisa que o do vídeo~, porém, **vamos segmentar cores**. 
 
 **Segmentação de cores** é a identificação e segregação daquela cor na imagem, por exemplo, abaixo temos uma imagem que mostra passo a passo como segmentamos e segregamos uma cor no ambiente. 
 
