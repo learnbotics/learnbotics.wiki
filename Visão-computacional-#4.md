@@ -1,7 +1,9 @@
 # O que são marcos fiduciais?
 Talvez você já ouviu falar sobre **QRcodes** ou **Apriltags**, mas dificilmente de **ARUCOS**. Vamos explicar a partir dos conhecidos e depois chegamos no Aruco, certo?
 ## Explicando
-**QRcodes** é um código de barras (igual a de boletos) que pode ser escaneado usando uma câmera. Talvez seu telefone celular consiga escanear um. Eles são usualmente utilizados em estabelecimentos de serviço para encaminhar o usuário à um site especifico. A pouco tempo o Instagram utilizou este tipo de código para que os usuários consigam compartilhar suas "páginas" apenas por meio deste código. **Resumindo**: QRcodes, Apriltags e Arucos são códigos que trazem informações, comumente chamados de marcos fiduciais. **Mas o que isso tem a ver com robótica?** Calma jovem padawan, tudo ao final fará sentido.
+**QRcodes** é um código de barras (igual a de boletos) que pode ser escaneado usando uma câmera. Talvez seu telefone celular consiga escanear um. Eles são usualmente utilizados em estabelecimentos de serviço para encaminhar o usuário à um site especifico. A pouco tempo o Instagram utilizou este tipo de código para que os usuários consigam compartilhar suas "páginas" apenas por meio deste código. 
+
+**Resumindo**: QRcodes, Apriltags e Arucos são códigos que trazem informações, comumente chamados de marcos fiduciais. **Mas o que isso tem a ver com robótica?** Calma jovem padawan, tudo ao final fará sentido.
 * Marcos fiduciais
 
 FIGURA
