@@ -27,4 +27,4 @@ Mas o que é isso? Quando o motorista pisa no pedal do freio, ele na verdade est
 O atuador pneumático da imagem acima faz, exatamente, o que parece pelo nome, ele converte um impulso pneumático (ar comprimido) em movimento mecânico. Basicamente o ar pressurizado entra na câmara e empurra a haste para frente.
 
 ## Concluindo
-Agora que você já tem uma noção básica do que é um atuador, e exemplos de alguns tipos, você está preparado para nossa conversa sobre os Dynamixels. Então siga para a página Dynamixels #2
+Agora que você já tem uma noção básica do que é um atuador, e exemplos de alguns tipos, você está preparado para nossa conversa sobre os Dynamixels. Então siga para a página [Dynamixels #2](https://github.com/leo5on/Learnbotics/wiki/Dynamixels-%232)
