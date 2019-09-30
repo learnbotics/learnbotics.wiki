@@ -72,7 +72,8 @@ def main():
     rospy.spin()
 
 if __name__ == "__main__":
-    main()```
+    main()
+```
 
 Esse script tem a função de fazer os dois motores das suas rodas girarem uma volta completa, fazendo assim o seu robô andar um pouco pra frente.
 ## Segunda parte: _Executando o código_
