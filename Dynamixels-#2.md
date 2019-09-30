@@ -18,5 +18,5 @@ Bom, por ter todas essas diferenças para um motor elétrico comum, o Dynamixel 
 No nosso robô que estamos montando e aprendendo a controlar juntos, os Dynamixels serão responsáveis por girar as rodas do nosso robô, fazendo-o andar de todas as maneiras possíveis: pra frente, pra trás, fazer curvas, dar a volta etc.
 
 ## Próximos passos
-Agora que você já sabe o que são os Dynamixels, vamos aprender a controlar eles e fazer eles mexerem! Para isso, é só você seguir para a página Dynamixels #3
+Agora que você já sabe o que são os Dynamixels, vamos aprender a controlar eles e fazer eles mexerem! Para isso, é só você seguir para a página [Dynamixels #3](https://github.com/leo5on/Learnbotics/wiki/Dynamixels-%233)
  
