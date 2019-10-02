@@ -8,7 +8,7 @@ Na página [Visão computacional #2](https://github.com/leo5on/Learnbotics/wiki/
 </p>
 
 
-Esta imagem esta segmentada em **quatro** janelas, que vamos identificar de 1 a 4 da esquerda para a direita, certo? Vamos apresentar o código agora, **não** se desespere, mais abaixo há a **explicação detalhada** de cada linha! Segue o código:
+Esta imagem esta segmentada em **quatro** janelas, que vamos identificar de 1 a 4 da esquerda para a direita! Vamos apresentar o código agora, **não** se desespere, mais abaixo há a **explicação detalhada** de cada linha! Segue o código:
 
 ```
 #!/usr/bin/env python
@@ -82,13 +82,13 @@ Com esse comando, estamos importando todas as bibliotecas do OpenCV 2.
     imagem = cv2.bitwise_not(frame)
     kernel = np.ones((5,5),np.uint8)
 ```
-Na linha 16 a 18 temos esta conversão de RGB para BGR, você se lembra que as câmeras RGB **enxergam** o mundo com estas três cores? O OpenCV utiliza o formato BGR, por isso, precisamos converter para este formato.
+Acima temos esta conversão de RGB (_Red, Green, Blue_) para BGR (_Blue, Green, Red_), você se lembra que as câmeras RGB **enxergam** o mundo com estas três cores? O OpenCV utiliza o formato BGR, por isso, precisamos converter para este formato.
 
 ```
     # Convertendo BGR para HSV
     hsv = cv2.cvtColor(imagem, cv2.COLOR_BGR2HSV) 
 ``` 
-Na linha 21 temos uma conversão de BGR para HSV, "UÉ, O OPENCV NÃO TRABALHA APENAS COM BGR?", **não** isso é um conceito falho. Eles trabalham com BGR pois quando lançaram o OpenCV a grande maioria das câmeras utilizavam BGR. Para a identificação da cor vermelha, é melhor se trabalhar com HSV (_hue, saturation, value_), por ser tornar mais fácil a **identificação** da cor.
+Acima encontramos uma conversão de BGR para HSV  (_hue, saturation, value_), "UÉ, O OPENCV NÃO TRABALHA APENAS COM BGR?", **não** isso é um conceito falho. Eles trabalham com BGR pois quando lançaram o OpenCV a grande maioria das câmeras utilizavam BGR. Por vários motivos (~ se quiser se aprofundar, dê uma pesquisada~), para a identificação da cor vermelha, é melhor se trabalhar com HSV, por ser tornar mais fácil a **identificação** da cor.
 
 ```     
     # Definindo o range da cor vermelha em HSV
@@ -96,18 +96,18 @@ Na linha 21 temos uma conversão de BGR para HSV, "UÉ, O OPENCV NÃO TRABALHA A
     upper_red = np.array([90,255,255]) #Maior valor
 
 ```
-Nas linhas 24 e 25 estamos definindo o range de cor vermelha. **Ficou meio confuso né?** Vamos lá: Quando unimos azul e amarelo temos verde, certo? É quase o mesmo principio que estamos utilizando. Cada pixel da imagem tem um valor de Azul, Verde e Vermelho (BGR), porém, lembre-se que estamos trabalhando com HSV, então cada pixel tem um valor de Hue, Saturation e Value. 
+Nas linhas acima estamos definindo o range de cor vermelha. **Ficou meio confuso né?** Vamos lá: Quando unimos azul e amarelo temos verde, certo? É quase o mesmo principio que estamos utilizando. Cada pixel da imagem tem um valor de Azul, Verde e Vermelho (BGR), porém, lembre-se que estamos trabalhando com HSV, então cada pixel tem um valor de Hue, Saturation e Value. 
 
 ```
     #Identificação e segmentação de edges
     edges = cv2.Canny(frame,100,200)
 ```
-Na linha 28 temos a função ```cv2.Canny```, esta função **identifica** e **segmenta** os _edges_ (arestas), o resultado disso pode ser visto na janela 02. Caso queira se aprofundar mais, segue o [link dos tutoriais](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_contours/py_contours_begin/py_contours_begin.html)
+A função ```cv2.Canny```, esta função **identifica** e **segmenta** os _edges_ (arestas), o resultado disso pode ser visto na janela 02. Caso queira se aprofundar mais, segue o [link dos tutoriais](https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_contours/py_contours_begin/py_contours_begin.html).
 ```
     # Threshold de HSV para apenas pegar vermelho
     mask = cv2.inRange(hsv, lower_red, upper_red)
 ```
-Na linha 31 temos a função ```cv2.inRange``` que aplica os ranges que **escolhemos** na imagem segmentando assim apenas o vermelho.
+A função ```cv2.inRange``` que aplica os ranges que **escolhemos** na imagem segmentando assim apenas o vermelho.
  
 ```
     #Utilização de tratamento de imagem - Opening
@@ -117,7 +117,7 @@ Na linha 31 temos a função ```cv2.inRange``` que aplica os ranges que **escolh
     #Utilização de tratamento de imagem - Closing
     closing = cv2.morphologyEx(opening2, cv2.MORPH_CLOSE, kernel)
 ```
-Na linha 33 a 38 temos aplicações de tratamento de imagem, não vamos comentar muito sobre isso por conter métodos avançados, caso queira se aprofundar, segue o [link](https://docs.opencv.org/trunk/d9/d61/tutorial_py_morphological_ops.html)
+Acima temos aplicações de tratamento de imagem, não vamos comentar muito sobre isso por conter métodos avançados, caso queira se aprofundar, segue o [link](https://docs.opencv.org/trunk/d9/d61/tutorial_py_morphological_ops.html).
 ### Rodando o código
 Vamos colocar para funcionar? Faça uma cópia do programa e salve como redfilter.py no seu workspace.
 **Se lembre de dar o comando para torna-lo executável:**
@@ -127,11 +127,11 @@ chmod +x redfilter.py
 Para rodar, apenas escreva:
 ``` python redfilter.py```
 
-**EAE, funcionou?** Caso aconteça algum imprevisto, lembre-se, pesquise!
+**Funcionou?** Caso aconteça algum imprevisto, lembre-se, pesquise!
 
 ## Agora você exercitando:
 Agora que você já sabe segmentar a cor vermelha, tente com outras cores! **Como dica**, tente procurar outros exemplos na internet, se lembre dos links que disponibilizamos aqui!
 ## Conclusão:
-Você teve uma breve apresentação sobre o OpenCV e uma das suas aplicações, próximo tutorial vamos apresentar **ARUCOS** e como identifica-los! Eles serão importantes para o desafio final, fique ligado!
+Você teve uma breve apresentação sobre o OpenCV e uma das suas **muitas** aplicações, (próximo tutorial)[https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%234] vamos apresentar **ARUCOS** e como identificá-los! Eles serão importantes para o desafio final, fique ligado!
 
 
