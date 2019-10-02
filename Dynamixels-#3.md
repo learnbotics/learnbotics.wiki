@@ -50,11 +50,6 @@ class motor_movement():
         self.pub_dyna1.publish(dyna1)
         self.pub_dyna2.publish(dyna2)
 
-    # método responsável pelas publicações dos comandos para os motores
-    def movement(self):
-        # Esse comando fará as rodas darem uma volta completa, o que por sua vez fará o robô andar um pouco para frente
-        self.mm.pub_movement(2*pi,2*pi)
-
 def main():
 
     # Inicia o nó do ROS de uma forma anônima pra evitar repetição do nome
@@ -63,9 +58,18 @@ def main():
     # Essa linha é responsável por iniciar a classe que controla os comandos de movimento do motor
     mm = motor_movement()
 
-    # Essa linha da propriamente dito o comando pro robô andar
-    mm.movement()
+    # Aqui temos o ato de passar os valores das variáveis da classe, para variáveis que podemos manipular
+    dyna1_pose = mm.get_dyna1_position()
+    dyna2_pose = mm.get_dyna2_position()
 
+    # Aqui vamos estipular que o novo comando dos motores será sempre a posição atual mais uma volta completa
+    dyna1_goal = dyna1_pose + (2*pi)
+    dyna2_goal = dyna2_pose + (2*pi)
+
+    # Essa linha da propriamente dito o comando para o robô andar
+    mm.pub_movement(dyna1_goal,dyna2_goal)
+
+    # Essa linha faz com que o programa se repita até que ctrl+c seja usado no terminal que roda o programa
     rospy.spin()
 
 if __name__ == "__main__":
