@@ -17,17 +17,14 @@ Como haviamos comentado antes, um QRcode, Apriltags ou Aruco contém informaçõ
 Na robótica há um conceito chamado **POSE**, que não é nada mais que a **posição** de um robô em relação a algo. Essa posição é comumente utilizada nos planos X,Y e Z, como podemos ver na imagem do nosso robô, logo abaixo. Saber a pose na robótica tem uma grande relevância quando queremos que o nosso robô tenha uma autonomia.
 
 <p align="center">
-  <img width="600" height="400" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/pose_robot.png
-">
+  <img width="600" height="400" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/pose_ourrobt.png">
 </p>
-
-Há muitas informações na imagem, mas por agora, apenas se concentre nas setas de cada "componente" contido na imagem. Essas setas representam a **pose** de cada componente.
 
 Conseguiu entender a importância de sabermos a **exata posição**? Vamos pensar em algo mais prático: Imagine, você, tendo que explorar uma caverna que ninguém nunca explorou. Você tem como função explorá-la e construir um mapa dela. À medida que você entra na caverna, mais difícil fica de se localizar, já que toda a sua referência de localização (a entrada) já ficou para trás. Para solucionar isso, podemos utilizar um GPS, IMU, odometria (quando tratamos de robôs). 
 
 Mas qual o motivo de estarmos falando de **_pose_**? Pelo fato que se quisermos nos referenciar a partir de um ARUCO, nós podemos!!! Ou seja, quando tivermos uma aplicação que o nosso robô tenha que **identificar** um ARUCO para **saber** a sua **posição**, nós podemos fácilmente!
 
-### Mas como isso é possível?
+### Arucos para identificar pose?
 Você se lembra do nosso papo sobre **_features_**? Bom, cada Aruco (sim, são muitos) tem as suas características, e são caracterizados em famílias, essa segregação é a partir do tamano do aruco. Cada Aruco tem um **ID próprio**, como se fosse um nome, ou seja, um aruco da família 5x5 com ID 1 é diferente do Aruco da mesma família com um ID diferente.
 
 **Todo Aruco** há um corner principal, e esse corner, sempre estará na mesma posição, mesmo se o Aruco for rotacionado. Abaixo, pode-se ver um aruco com **ID 23** e seu corner principal representado por um quadrado vermelho.
@@ -44,6 +41,12 @@ Isso é de suma importância para se encontrar a pose, já que iremos saber se o
   <img width="600" height="400" src="https://github.com/leo5on/Learnbotics/blob/develop/Images/pose.png">
 </p>
 
+### Limitação
+A principal limitação de um ARUCO é se ele estiver **OBSTRUÍDO** de alguma forma, a identificação se torna impossível, como pode ser vista abaixo.
+
+<p align="center">
+  <img width="300" height="300" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/obstrucao_aruco.png">
+</p>
 
 [**Caso você queira aprender mais sobre arucos, dê uma olhada neste link**](https://docs.opencv.org/trunk/d5/dae/tutorial_aruco_detection.html)
 
