@@ -30,17 +30,15 @@ Mas qual o motivo de estarmos falando de **_pose_**? Pelo fato que se quisermos 
 ### Mas como isso é possível?
 Você se lembra do nosso papo sobre **_features_**? Bom, cada Aruco (sim, são muitos) tem as suas características, e são caracterizados em famílias, essa segregação é a partir do tamano do aruco. Cada Aruco tem um **ID próprio**, como se fosse um nome, ou seja, um aruco da família 5x5 com ID 1 é diferente do Aruco da mesma família com um ID diferente.
 
-**Todo Aruco** há um corner principal, e esse corner, sempre estará na mesma posição, mesmo se o Aruco for rotacionado, como pode ser mostrado abaixo:
+**Todo Aruco** há um corner principal, e esse corner, sempre estará na mesma posição, mesmo se o Aruco for rotacionado. Abaixo, pode-se ver um aruco com **ID 23** e seu corner principal representado por um quadrado vermelho.
 
-<p align="left">
-  <img width="300" height="300" src="https://github.com/leo5on/Learnbotics/blob/develop/Images/Aruco23.png">
+<p align="center">
+  <img width="300" height="300" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Aruco23.png">
 </p>
-<p align="left">
-  <img width="300" height="300" src="https://github.com/leo5on/Learnbotics/blob/develop/Images/Aruco23.png">
+<p align="center">
+  <img width="300" height="300" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/Aruco23_rotacionado.png">
 </p>
 Isso é de suma importância para se encontrar a pose, já que iremos saber se o robô está rotacionado ou deslocado em relação a este corner. Abaixo temos uma figura mostrando a pose dos Arucos.
-
-* Pose dos arucos
 
 <p align="center">
   <img width="600" height="400" src="https://github.com/leo5on/Learnbotics/blob/develop/Images/pose.png">
@@ -101,18 +99,18 @@ cv2.destroyAllWindows()
 dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_6X6_250)
 #dictionary = cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_ARUCO_ORIGINAL)
 ``` 
-Na linha 10 a 12 temos os dicionários de arucos, estes dicionários remetem aos arucos e suas famílias. Por exemplo, o cv2.aruco.dict_6x6 tem todos os arucos da família 6x6.
+Na linhas acima temos os dicionários de arucos, estes dicionários remetem aos arucos e suas famílias. Por exemplo, o cv2.aruco.dict_6x6 tem todos os arucos da família 6x6.
 
 ``` 
     res = cv2.aruco.detectMarkers(gray, dictionary)
 ```
-Na linha 22 apresenta uma função cv2.aruco que utiliza um objeto detectMarkers, ele identifica os arucos a partir do dicionário.
+A função cv2.aruco que utiliza um objeto detectMarkers, ele identifica os arucos a partir do dicionário.
 
 ```
     if len(res[0]) > 0:
         cv2.aruco.drawDetectedMarkers(frame,res[0],res[1])
 ```
-Na linha 25 a 26 temos um condicional que se ele identificar um aruco ele deve desenhar o corner principal e o ID do aruco.
+O condicional apresentado acima que se ele identificar um aruco ele deve desenhar o corner principal e o ID do aruco.
 
 ### Rodando o código
 Vamos colocar para **funcionar**? Faça uma cópia do programa e salve como aruco_vision.py no seu workspace. Se lembre de dar o comando para torna-lo executável:
@@ -121,10 +119,10 @@ chmod +x aruco_vision.py
 ```
 Para rodar, apenas escreva: ```python aruco_vision.py```
 
-**Eai, funcionou? Caso tenha um emprevisto, lembre-se **pesquise**!
+** Funcionou? ** Caso tenha um emprevisto, lembre-se **pesquise**!
 
 ### Agora você exercitando:
 Agora que você já sabe identificar **Arucos**, crie uma lógica que tire uma foto após identificar o Aruco! Como dica, tente procurar outros exemplos na internet, se lembre dos links que disponibilizamos aqui!
 
 ## Conclusão
-Você teve uma breve apresentação sobre o OpenCV  e marcos fiduciais, agora você sabe muito mais sobre visão computacional do que a maioria das pessoas. Saiba que isso é muita coisa, fique feliz!!
+Você teve uma breve apresentação sobre o OpenCV  e marcos fiduciais, agora você sabe muito mais sobre visão computacional do que a maioria das pessoas. Saiba que isso é **muita** coisa, fique feliz!!
