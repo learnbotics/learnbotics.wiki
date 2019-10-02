@@ -132,6 +132,6 @@ Para rodar, apenas escreva:
 ## Agora você exercitando:
 Agora que você já sabe segmentar a cor vermelha, tente com outras cores! **Como dica**, tente procurar outros exemplos na internet, se lembre dos links que disponibilizamos aqui!
 ## Conclusão:
-Você teve uma breve apresentação sobre o OpenCV e uma das suas **muitas** aplicações, (próximo tutorial)[https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%234] vamos apresentar **ARUCOS** e como identificá-los! Eles serão importantes para o desafio final, fique ligado!
+Você teve uma breve apresentação sobre o OpenCV e uma das suas **muitas** aplicações, [próximo tutorial](https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%234) vamos apresentar **ARUCOS** e como identificá-los! Eles serão importantes para o desafio final, fique ligado!
 
 
