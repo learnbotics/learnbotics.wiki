@@ -88,7 +88,7 @@ Para rodar, alguns comandos:
 
 ``` roscore ```
 
-``` rosrun dynamixel cinematica_1.py```
+``` rosrun progs_modelo cinematica_1.py```
 
 **Funcionou?** Caso aconteça algum imprevisto, lembre-se, pesquise!
 
