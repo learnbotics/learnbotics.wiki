@@ -203,3 +203,9 @@ if __name__ == "__main__":
 ```
 
 E com isso temos o nosso programa para mexer os Dynamixels.
+
+## Que tal um **Desafio** ?
+
+Agora que você sabe como fazer o seu robô andar pra frente fazendo as rodas darem uma volta completa a cada comando, porque você não tenta fazer o seu robô andar para trás? E depois, mais avançado, porque não tenta fazer com que ele dê a volta? 
+
+* Lembrando sempre: Na dúvida? **Pesquise!**
