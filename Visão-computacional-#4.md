@@ -17,7 +17,7 @@ Como haviamos comentado antes, um QRcode, Apriltags ou Aruco contém informaçõ
 Na robótica há um conceito chamado **POSE**, que não é nada mais que a **posição** de um robô em relação a algo. Essa posição é comumente utilizada nos planos X,Y e Z, como podemos ver na imagem do nosso robô, logo abaixo. Saber a pose na robótica tem uma grande relevância quando queremos que o nosso robô tenha uma autonomia.
 
 <p align="center">
-  <img width="600" height="400" src="https://github.com/leo5on/Learnbotics/blob/develop/Images/pose_robot.png
+  <img width="600" height="400" src="https://raw.githubusercontent.com/leo5on/Learnbotics/develop/Images/pose_robot.png
 ">
 </p>
 
