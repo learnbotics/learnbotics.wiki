@@ -10,9 +10,7 @@ import cv2
 import numpy as np
 from std_msgs.msg import Float64
 from std_msgs.msg import String
-from sensor_msgs.msg import Image
 from dynamixel_msgs.msg import JointState
-from cv_bridge import CvBridge, CvBridgeError
 from math import pi
 
 # Classe responsável por todas as variáveis, funções e métodos usados no movimento dos motores
@@ -48,12 +46,12 @@ class motor_movement():
     def get_dyna2_position(self):
         return self.dyna2_position
         
-    # método responsável por especificar o que será pubicado em cada tópico
+    # método responsável por especificar o que será publicado em cada tópico
     def pub_movement(self, dyna1, dyna2):
         self.pub_dyna1.publish(dyna1)
         self.pub_dyna2.publish(dyna2)
 
-    # método responsável pelas ppublicações dos comandos para os motores
+    # método responsável pelas publicações dos comandos para os motores
     def movement(self):
         # Esse comando fará as rodas darem uma volta completa, o que por sua vez fará o robô andar um pouco para frente
         self.mm.pub_movement(2*pi,2*pi)
@@ -77,4 +75,5 @@ if __name__ == "__main__":
 
 Esse script tem a função de fazer os dois motores das suas rodas girarem uma volta completa, fazendo assim o seu robô andar um pouco pra frente.
 ## Segunda parte: _Executando o código_
+
 ## Terceira parte: _Analisando o código_ 
