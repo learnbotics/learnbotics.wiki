@@ -51,15 +51,15 @@ Com os itens em mãos, vamos iniciar a montagem.
 
 [Imgur](https://i.imgur.com/Qi7AVoK.jpg)
 
-6. Encaixe as rodas do Learnbotics nos Flanges e fixe cada roda utilizando 8 Parafusos Allen de cabeça cilíndrica #3-48 1/2''. Encaixe também o Chassi2 (roxo) em cima do Chassi1, como na imagem.
+**6.** Encaixe as rodas do Learnbotics nos Flanges e fixe cada roda utilizando 8 Parafusos Allen de cabeça cilíndrica #3-48 1/2''. Encaixe também o Chassi2 (roxo) em cima do Chassi1, como na imagem.
 
 [Imgur](https://i.imgur.com/M1gd5xq.jpg)
 
-7. Coloque o Raspberry Pi em cima do Chassi2 e fixe-o com 4 Parafusos Allen de cabeça cilíndrica M2.5 de 4mm. Faça o mesmo com o Conversor DC-DC que restou, utilizando os últimos 2 Parafusos Allen.
+**7.** Coloque o Raspberry Pi em cima do Chassi2 e fixe-o com 4 Parafusos Allen de cabeça cilíndrica M2.5 de 4mm. Faça o mesmo com o Conversor DC-DC que restou, utilizando os últimos 2 Parafusos Allen.
 
 [Imgur](https://i.imgur.com/FTh8iPU.jpg)
 
-8. Coloque a capa do robô por cima do Chassi2 e fixe-a com 4 Parafusos de cabeça escareada M2.5 de 12mm. Por fim, adicione a Webcam no espaço dianteiro da capa e use fita adesiva para fixa-la.
+**8.** Coloque a capa do robô por cima do Chassi2 e fixe-a com 4 Parafusos de cabeça escareada M2.5 de 12mm. Por fim, adicione a Webcam no espaço dianteiro da capa e use fita adesiva para fixa-la.
 
 (Imagem8)
 
