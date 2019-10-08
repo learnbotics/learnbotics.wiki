@@ -36,7 +36,7 @@ Com os itens em mãos, vamos iniciar a montagem.
 
 **2.** Em seguida, encaixe o conjunto anterior no Chassi principal do robô (Chassi1). Para fixa-los, use mais um conjunto de Parafusos de 12mm com Porcas M2.5. 
 
-(Imagem2)
+(Imagem2) [Imgur](https://i.imgur.com/uBCNn28.jpg)
 
 
 **3.** Monte o conjunto da roda esférica e, com ajuda de 2 Parafusos Allen de cabeça escareada M3 de 6mm, conecte ao Chassi3 (em azul).
