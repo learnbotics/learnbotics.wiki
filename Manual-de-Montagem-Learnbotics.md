@@ -61,5 +61,5 @@ Com os itens em mãos, vamos iniciar a montagem.
 
 **8.** Coloque a capa do robô por cima do Chassi2 e fixe-a com 4 Parafusos de cabeça escareada M2.5 de 12mm. Adicione a Webcam no espaço dianteiro da capa e use fita adesiva para fixa-la. Por fim, coloque a bateria pela parte traseira do robô e aproveite o seu novo parceiro!
 
-(Imagem8)
+(Imagem8) [Imgur](https://i.imgur.com/83k4IfJ.jpg)
 
