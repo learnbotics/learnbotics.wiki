@@ -31,7 +31,7 @@ Com os itens em mãos, vamos iniciar a montagem.
 **1.** Inicie a montagem do Learnbotics encaixando os Dynamixels MX 28 nos seus suportes e fixando-os com 4 Parafusos de cabeça escareada de 12mm e 4 Porcas M2.5 para cada. Encaixe também os Flanges Dynamixel-Roda nos eixos dos Dynamixels e use os 2 Parafusos Allen de cabeça cilíndrica #3-48 7/16'' pra fixa-los.
 
 <p align="center">
-  <img width="460" height="700" src="https://i.imgur.com/xpjrQKo.jpg">
+  <img width="500" height="500" src="https://i.imgur.com/xpjrQKo.jpg">
 </p>
 
 
