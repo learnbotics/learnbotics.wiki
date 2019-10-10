@@ -30,9 +30,7 @@ Com os itens em mãos, vamos iniciar a montagem.
 
 **1.** Inicie a montagem do Learnbotics encaixando os Dynamixels MX 28 nos seus suportes e fixando-os com 4 Parafusos de cabeça escareada de 12mm e 4 Porcas M2.5 para cada. Encaixe também os Flanges Dynamixel-Roda nos eixos dos Dynamixels e use os 2 Parafusos Allen de cabeça cilíndrica #3-48 7/16'' pra fixa-los.
 
-<p align="center">
-  <img width="500" height="500" src="https://i.imgur.com/xpjrQKo.jpg">
-</p>
+![Imgur](https://i.imgur.com/xpjrQKo.jpg)
 
 
 
@@ -43,25 +41,25 @@ Com os itens em mãos, vamos iniciar a montagem.
 
 **3.** Monte o conjunto da roda esférica e, com ajuda de 2 Parafusos Allen de cabeça escareada M3 de 6mm, conecte ao Chassi3 (em azul).
 
-[Imgur](https://i.imgur.com/D0HJqeM.jpg)
+![Imgur](https://i.imgur.com/D0HJqeM.jpg)
 
 **4.** Conecte um dos Conversores DC-DC ao Chassi3, usando 2 Parafusos Allen de cabeça cilíndrica M2.5 de 4mm.
 
-[Imgur](https://i.imgur.com/tdVJVuh.jpg)
+![Imgur](https://i.imgur.com/tdVJVuh.jpg)
 
 **5.** Una o conjunto final da etapa 4 com o conjunto da etapa 2 utilizando os 6 Parafusos de cabeça escareada M2.5 de 25mm.  
 
-[Imgur](https://i.imgur.com/Qi7AVoK.jpg)
+![Imgur](https://i.imgur.com/Qi7AVoK.jpg)
 
 **6.** Encaixe as rodas do Learnbotics nos Flanges e fixe cada roda utilizando 8 Parafusos Allen de cabeça cilíndrica #3-48 1/2''. Encaixe também o Chassi2 (roxo) em cima do Chassi1, como na imagem.
 
-[Imgur](https://i.imgur.com/M1gd5xq.jpg)
+![Imgur](https://i.imgur.com/M1gd5xq.jpg)
 
 **7.** Coloque o Raspberry Pi em cima do Chassi2 e fixe-o com 4 Parafusos Allen de cabeça cilíndrica M2.5 de 4mm. Faça o mesmo com o Conversor DC-DC que restou, utilizando os últimos 2 Parafusos Allen.
 
-[Imgur](https://i.imgur.com/FTh8iPU.jpg)
+![Imgur](https://i.imgur.com/FTh8iPU.jpg)
 
 **8.** Coloque a capa do robô por cima do Chassi2 e fixe-a com 4 Parafusos de cabeça escareada M2.5 de 12mm. Adicione a Webcam no espaço dianteiro da capa e use fita adesiva para fixa-la. Por fim, coloque a bateria pela parte traseira do robô e aproveite o seu novo parceiro!
 
-(Imagem8) [Imgur](https://i.imgur.com/83k4IfJ.jpg)
+![Imgur](https://i.imgur.com/83k4IfJ.jpg)
 
