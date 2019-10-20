@@ -6,7 +6,7 @@ Então vamos às peças:
 
 Servomotor Dynamixel MX-28 
 
-![](https://imgur.com/bFfqNeh)
+![Imgur](https://imgur.com/bFfqNeh)
 
 
 
