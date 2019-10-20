@@ -4,9 +4,13 @@ Nesta página gostaria de apresenta-los todos os componentes individualmente e e
 
 Então vamos às peças:
 
-Servomotor Dynamixel MX-28 
+**Servomotor Dynamixel MX-28** 
 
-![Imgur](https://imgur.com/bFfqNeh)
+O servomotor 
+
+![Imgur](https://i.imgur.com/bFfqNeh.jpg)
+
+
 
 
 
