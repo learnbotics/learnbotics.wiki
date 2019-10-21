@@ -6,7 +6,7 @@ Então vamos às peças:
 
 **Servomotor Dynamixel MX-28** 
 
-Os servomotores são muito utilizados na área da robótica por possuírem uma característica muito importante: o controle do movimento. Através da programação conseguimos enviar comandos para o motor girar um número específico de vezes, ou numa angulação desejada, o que possibilita alcançar objetivos como deslocar objetos de uma posição para outra.
+Os servomotores são muito utilizados na área da robótica por possuírem uma característica muito importante: o controle do movimento. Através da programação conseguimos enviar comandos para o motor girar um número específico de vezes, ou numa angulação desejada, o que possibilita alcançar objetivos como deslocar objetos de uma posição para outra. com grande precisão.
 
 No Learnbotics escolhemos o Dynamixel por ser um motor robusto, compacto e preciso, que, conectado ao Raspberry Pi, cumprirá as funções previamente programadas.
 
