@@ -75,4 +75,16 @@ Os flanges são peças que vem em conjunto com o Dynamixel e que tem a função 
 
 9. Esfera de 15mm
 
-A esfera faz parte do conjunto da Roda boba, e serve para servir de roda
+A esfera faz parte do conjunto da Roda boba, e serve para servir como roda frontal do robô, girando em qualquer direção livremente sendo guiada pelas rodas traseiras.
+
+10. "EmpurraEsfera"
+
+Essa peça tem a função de manter a esfera sempre tocando ao chão. Sua geometria foi construída para gerar o mínimo de atrito na esfera para que o movimento seja suave e contínuo.
+
+11. "SeguraEsfera"
+
+Este é o terceiro elemento do conjunto da Roda boba, que por sua vez vai ser a peça que estará conectada ao Chassi3 e abrigará os 2 componentes anteriores dentro de sua carcaça.
+
+12. Raspberry Pi
+
+Este é o cérebro do robô. 
