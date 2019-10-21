@@ -9,7 +9,7 @@ O número de componentes do kit é grande, então segue a lista e confere se est
 * 1 Capa do robô
 * 2 Suporte para os Servomotores
 * 2 Rodas traseiras
-* 2 Flanges Dynamixel-Roda
+* 2 Flanges Dynamixel
 * 1 Esfera de 15mm
 * 1 "EmpurraEsfera"
 * 1 "SeguraEsfera"
