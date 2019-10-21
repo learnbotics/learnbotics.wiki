@@ -105,11 +105,11 @@ Essa peça tem a função de manter a esfera sempre tocando ao chão. Sua geomet
 Este é o terceiro elemento do conjunto da Roda boba, que por sua vez vai ser a peça que estará conectada ao Chassi3 e abrigará os 2 componentes anteriores dentro de sua carcaça.
 
 <p align="center">
-  <img width="300" height="380" src="https://imgur.com/i4Buvj8.jpg">
+  <img width="300" height="380" src="https://imgur.com/ZoJ6BQD.jpg">
 </p>
 
 <p align="center">
-  <img width="300" height="380" src="https://imgur.com/q1p3Jq2.jpg">
+  <img width="500" height="380" src="https://imgur.com/q1p3Jq2.jpg">
 </p>
 
 **12. Raspberry Pi**
@@ -133,14 +133,14 @@ Uma Webcam padrão será utilizada no Learnbotics para filmar o cenário na fren
 Essa bateria robusta e eficiente será a fonte de energia necessária para todos os componentes do robô. Escolhida por sua longa durabilidade e confiabilidade, a bateria não nos deixará em apuros com facilidade. Como nem todos os componentes possuem a tensão de entrada igual a tensão de saída da bateria, serão utilizados conversores para permitir essa integração.
 
 <p align="center">
-  <img width="300" height="380" src="https://imgur.com/i4Buvj8.jpg">
+  <img width="500" height="380" src="https://imgur.com/r89vPbC.jpg">
 </p>
 
 15. Conversor DC-DC
 
-Os conversores DC/DC serão fundamenetais para assegurar uma tensão contínua regulada no nosso sistema. Eles modificam o nível de tensão para tornar possível, por exemplo, uma conexão estável entre a bateria de 14,4V e o Raspberry Pi de 5V.
+Os conversores DC/DC serão fundamentais para assegurar uma tensão contínua regulada no nosso sistema. Eles modificam o nível de tensão para tornar possível, por exemplo, uma conexão estável entre a bateria de 14,4V e o Raspberry Pi de 5V.
 
 <p align="center">
-  <img width="300" height="380" src="https://imgur.com/l53TISG.jpg">
+  <img width="400" height="380" src="https://imgur.com/l53TISG.jpg">
 </p>
 
