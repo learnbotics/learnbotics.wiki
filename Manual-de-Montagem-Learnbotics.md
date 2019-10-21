@@ -15,8 +15,8 @@ O número de componentes do kit é grande, então segue a lista e confere se est
 * 1 "SeguraEsfera"
 * 1 Raspberry Pi
 * 1 Webcam
-* 2 Conversores DC-DC
 * 1 Bateria Inspired Energy
+* 2 Conversores DC-DC
 * 12 Porcas M2.5
 * 2 Porcas M3
 * 16 Parafusos de cabeça escareada M2.5 de 12mm
