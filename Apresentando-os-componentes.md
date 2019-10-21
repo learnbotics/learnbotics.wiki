@@ -87,4 +87,4 @@ Este é o terceiro elemento do conjunto da Roda boba, que por sua vez vai ser a 
 
 12. Raspberry Pi
 
-Este é o cérebro do robô. 
+Este é o cérebro do robô. Responsável por fazer a comunicação entre os componentes eletrônicos, o Raspberry é um computador em uma única placa, onde programas podem ser instalados e periféricos porem ser conectados a suas portas USB. Esse dispositivo foi criado com a intenção de promover o ensino da ciência da computação, e por isso se alinhou perfeitamente com nossos objetivos nesse projeto.
