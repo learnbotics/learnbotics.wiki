@@ -120,7 +120,7 @@ Este é o cérebro do robô. Responsável por fazer a comunicação entre os com
   <img width="300" height="380" src="https://imgur.com/qFC0yat.jpg">
 </p>
 
-13. Webcam
+**13. Webcam**
 
 Uma Webcam padrão será utilizada no Learnbotics para filmar o cenário na frente do robô e permitir o uso da visão computacional para tomada de decisões a partir do que é visualizado pela Webcam.
 
@@ -128,7 +128,7 @@ Uma Webcam padrão será utilizada no Learnbotics para filmar o cenário na fren
   <img width="300" height="380" src="https://imgur.com/QdMrWQy.jpg">
 </p>
 
-14. Bateria Inspired Energy
+**14. Bateria Inspired Energy**
 
 Essa bateria robusta e eficiente será a fonte de energia necessária para todos os componentes do robô. Escolhida por sua longa durabilidade e confiabilidade, a bateria não nos deixará em apuros com facilidade. Como nem todos os componentes possuem a tensão de entrada igual a tensão de saída da bateria, serão utilizados conversores para permitir essa integração.
 
@@ -136,7 +136,7 @@ Essa bateria robusta e eficiente será a fonte de energia necessária para todos
   <img width="500" height="380" src="https://imgur.com/r89vPbC.jpg">
 </p>
 
-15. Conversor DC-DC
+**15. Conversor DC-DC**
 
 Os conversores DC/DC serão fundamentais para assegurar uma tensão contínua regulada no nosso sistema. Eles modificam o nível de tensão para tornar possível, por exemplo, uma conexão estável entre a bateria de 14,4V e o Raspberry Pi de 5V.
 
