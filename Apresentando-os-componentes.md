@@ -10,7 +10,10 @@ Os servomotores são muito utilizados na área da robótica por possuírem uma c
 
 No Learnbotics escolhemos o Dynamixel por ser um motor robusto, compacto e preciso, que, conectado ao Raspberry Pi, cumprirá as funções previamente programadas.
 
-![Imgur](https://i.imgur.com/bFfqNeh.jpg)
+<p align="center">
+  <img width="460" height="700" src="https://i.imgur.com/bFfqNeh.jpg">
+</p>
+
 
 
 
