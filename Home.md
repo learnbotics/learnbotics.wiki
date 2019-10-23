@@ -11,7 +11,7 @@ Aqui você vai encontrar todos os materiais necessários para iniciar seus estud
 * [Apresentando seus scripts de cinemática](https://github.com/leo5on/Learnbotics/wiki/Dynamixels-%233)
 * [Uma rápida conversa sobre Visão Computacional](https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%231#uma-r%C3%A1pida-conversa-sobre-vis%C3%A3o-computacional)
 * [Uma introdução ao OpenCV!](https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%232);
-* Apresentando seus _scripts_ de Visão;
+* [Apresentando seus scripts de visão computacional](https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%233);
 * Que tal integrar isso tudo?
 * **_Você está pronto para um desafio?_**
 
