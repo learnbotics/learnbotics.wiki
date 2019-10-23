@@ -16,5 +16,4 @@ Aqui você vai encontrar todos os materiais necessários para iniciar seus estud
 * **_Você está pronto para um desafio?_**
 
 Além disso você também vai encontrar alguns documentos extras:
-* Quem somos?
 * [Alguns Sites Interessantes](https://github.com/leo5on/Learnbotics/wiki/Alguns-Sites-Interessantes)
