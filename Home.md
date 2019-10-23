@@ -5,7 +5,7 @@ Aqui você vai encontrar todos os materiais necessários para iniciar seus estud
 * O que é um robô;
 * Introdução à Robótica nos dias de hoje _(e alguns conceitos básicos!)_;
 * Ligando a Raspberry Pi;
-* Uma conversa sobre o _ROS_;
+* [Uma conversa sobre o _ROS_;](https://github.com/leo5on/Learnbotics/wiki/Uma-Conversa-Sobre-o-ROS);
 * [Uma rápida conversa sobre atuação](https://github.com/leo5on/Learnbotics/wiki/Dynamixels-%231)
 * Ligando _(e controlando!)_ seus Dynamixels;
 * [Apresentando seus scripts de cinemática](https://github.com/leo5on/Learnbotics/wiki/Dynamixels-%233)
