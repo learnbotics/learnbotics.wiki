@@ -46,4 +46,4 @@ Utilizar um Publisher (ou publicar) é o ato de você enviar uma mensagem do seu
 ## **_Subscriber_**
 Semelhante ao Publisher, utilizar um Subscriber é o ato de você ler as mensagens que estão disponíveis nos tópicos, em uma linguagem que seu computador possa processar.
 
-Bom, agora que você já sabe como alguém que usa o ROS conversa, vamos Entender como o ROS funciona.
+Bom, agora que você já sabe como alguém que usa o ROS conversa, vamos [entender como o ROS funciona](https://github.com/leo5on/Learnbotics/wiki/Uma-Conversa-Sobre-o-ROS-%233).
