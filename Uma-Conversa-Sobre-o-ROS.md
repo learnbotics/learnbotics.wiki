@@ -22,6 +22,6 @@ Então, no cenário que estamos analisando, como seria o funcionamento do robô 
 
 Talvez você esteja se perguntando agora, “e se eu mudar a bola de lugar?”, bom, não se preocupe, porque o ROS estabelece essa comunicação em tempo real, por tempo indeterminado. Ou seja, essa comunicação entre os sensores está sendo feita instantaneamente pelo tempo que for necessário.
 
-Agora que você entendeu o que é o ROS, vamos ver um pouco de Conceitos Básicos!
+Agora que você entendeu o que é o ROS, vamos ver um pouco de [Conceitos Básicos!](https://github.com/leo5on/Learnbotics/wiki/Uma-Conversa-Sobre-o-ROS-%232)!
 
 
