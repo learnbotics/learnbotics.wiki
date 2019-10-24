@@ -61,4 +61,4 @@ Após salvar o programa, o próximo passo é de torná-lo executável. **O que �
 
 Após usar este comando, o seu programa pode ser reconhecido pelo seu computador!
 
-Agora que você já tem um programa que usa o ROS para falar, que tal fazer um programa que usa o ROS para ouvir? Siga para a próxima página que temos um desafio te aguardando!
+Agora que você já tem um programa que usa o ROS para falar, que tal fazer um programa que usa o ROS para ouvir? Siga para a [próxima página](https://github.com/leo5on/Learnbotics/wiki/Uma-Conversa-Sobre-o-ROS-%238) que temos um desafio te aguardando!
