@@ -21,5 +21,5 @@ Isso irá fazer abrir uma janela com um monte de coisas diferentes escritas, nã
 
 **ATENÇÃO**: Não é recomendado que você altere alguma outra coisa no .bashrc. 
 
-Agora que nosso Workspace já pode ser encontrado, vamos ciar o nosso primeiro Pacote!
+Agora que nosso Workspace já pode ser encontrado, vamos ciar o nosso [primeiro Pacote](https://github.com/leo5on/Learnbotics/wiki/Uma-Conversa-Sobre-o-ROS-%236)!
 
