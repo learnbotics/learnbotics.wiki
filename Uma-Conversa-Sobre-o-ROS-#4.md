@@ -21,4 +21,4 @@ e depois vamos compilar a pasta usando o comando:
 
 `catkin_make`
 
-Agora que você já criou seu primeiro workspace, vamos aprender a dizer ao computador que ele é um workspace. Para isso, siga para o próximo tutorial!
+Agora que você já criou seu primeiro workspace, vamos aprender a dizer ao computador que ele é um workspace. Para isso, siga para o [próximo tutorial](https://github.com/leo5on/Learnbotics/wiki/Uma-Conversa-Sobre-o-ROS-%235)!
