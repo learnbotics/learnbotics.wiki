@@ -31,4 +31,4 @@ Depois de criado seu pacote, para utilizá-lo, você precisa ainda compilar o se
 
 **ATENÇÃO**: Sempre depois de criar um novo pacote, antes de utilizá-lo, você **deve** compilar o seu workspace de novo! Vale lembrar também que o comando catkin_make só deve ser chamado na pasta geral do seu Workspace.
 
-Agora que criamos o nosso primeiro pacote, vamos lá criar o nosso primeiro script!
+Agora que criamos o nosso primeiro pacote, vamos lá criar o nosso [primeiro script](https://github.com/leo5on/Learnbotics/wiki/Uma-Conversa-Sobre-o-ROS-%237)!
