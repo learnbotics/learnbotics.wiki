@@ -1,8 +1,7 @@
 # _Learnbotics_: Um Novo Jeito de Ensinar Robótica
 ## Bem-vindo à Wiki da Learnbotics!
 Aqui você vai encontrar todos os materiais necessários para iniciar seus estudos com o Kit da Learnbotics. Nesta wiki você vai encontrar os seguintes materiais:
-* Um breve histórico da Robótica;
-* O que é um robô;
+* [O que é um robô](https://github.com/leo5on/Learnbotics/wiki/O-que-é-um-robô);
 * Introdução à Robótica nos dias de hoje _(e alguns conceitos básicos!)_;
 * [Apresentando seu robô](https://github.com/leo5on/Learnbotics/wiki/Apresenta%C3%A7%C3%A3o-dos-componentes);
 * Ligando a Raspberry Pi;
