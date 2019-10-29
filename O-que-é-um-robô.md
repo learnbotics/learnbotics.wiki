@@ -15,7 +15,7 @@ Figura 1: ASIMO.
   <img width="500" height="490" src="https://raw.githubusercontent.com/vitinhorez/learnbotics_monografia/rev/ref_teo/Figures/figura1refbot.png">
 </p>
 
-# Uma breve explicação do funcionamento de sistema robóticos
+# Uma breve explicação do funcionamento de sistemas robóticos
 O uso de robôs industriais como o UNIMATE tem como principal reflexo a automatização da produção, aumentando, portanto, a quantidade de produtos gerados em dado período de tempo. Outro fator que pode ser relacionado ao uso de robôs em linha de produção é a melhora nas condições de trabalho do ser humano, por meio da redução de atividades perigosas ou insalubres.
 O controle de sistemas robóticos, com o passar dos anos, vem se tornando mais complexo e especializado, porém pode ser simplificado para um controle de malha fechada, que pode ser visto na Figura 02.
 
