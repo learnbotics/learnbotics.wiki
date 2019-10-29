@@ -122,7 +122,7 @@ chmod +x aruco_vision.py
 ```
 Para rodar, apenas escreva: ```python aruco_vision.py```
 
-** Funcionou? ** Caso tenha um emprevisto, lembre-se **pesquise**!
+**Funcionou?** Caso tenha um imprevisto, lembre-se **pesquise**!
 
 ### Agora você exercitando:
 Agora que você já sabe identificar **Arucos**, crie uma lógica que tire uma foto após identificar o Aruco! Como dica, tente procurar outros exemplos na internet, se lembre dos links que disponibilizamos aqui!
