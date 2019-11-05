@@ -13,8 +13,6 @@ Aqui você vai encontrar todos os materiais necessários para iniciar seus estud
 * [Uma rápida conversa sobre Visão Computacional](https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%231#uma-r%C3%A1pida-conversa-sobre-vis%C3%A3o-computacional)
 * [Uma introdução ao OpenCV!](https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%232);
 * [Apresentando seus scripts de visão computacional](https://github.com/leo5on/Learnbotics/wiki/Vis%C3%A3o-computacional-%233);
-* Que tal integrar isso tudo?
-* **_Você está pronto para um desafio?_**
 
 Além disso você também vai encontrar alguns documentos extras:
 * [Alguns Sites Interessantes](https://github.com/leo5on/Learnbotics/wiki/Alguns-Sites-Interessantes)
