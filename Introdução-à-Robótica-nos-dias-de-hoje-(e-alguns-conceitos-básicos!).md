@@ -21,6 +21,7 @@ As aplicações da visão computacional são bastante amplas, e pode ser usada d
 Figura 01: Visão da câmera - Piloto automático.
 </p>
 </sub>
+
 <p align="center">
   <img width="500" height="490" src="https://imgur.com/a/8NwK1Fe">
 </p>
