@@ -21,8 +21,8 @@ O número de componentes do kit é grande, então segue a lista e confere se est
 * 12 Porcas M2.5
 * 2 Porcas M3
 * 16 Parafusos de cabeça escareada M2.5 de 12mm
-* 6 Parafusos de cabeça escareada M2.5 de 25mm
-* 16 Parafusos Allen de cabeça cilíndrica #3-48 1/2''
+* 4 Parafusos de cabeça escareada M2.5 de 25mm
+* 8 Parafusos Allen de cabeça cilíndrica #3-48 1/2''
 * 2 Parafusos Allen de cabeça cilíndrica #3-48 7/16''
 * 2 Parafusos Allen de cabeça escareada M3 de 6mm
 * 8 Parafusos Allen de cabeça cilíndrica M2.5 de 4mm
@@ -48,11 +48,11 @@ Com os itens em mãos, vamos iniciar a montagem.
 
 ![Imgur](https://i.imgur.com/tdVJVuh.jpg)
 
-**5.** Una o conjunto final da etapa 4 com o conjunto da etapa 2 utilizando os 6 Parafusos de cabeça escareada M2.5 de 25mm.  
+**5.** Una o conjunto final da etapa 4 com o conjunto da etapa 2 utilizando os 4 Parafusos de cabeça escareada M2.5 de 25mm.  
 
 ![Imgur](https://i.imgur.com/Qi7AVoK.jpg)
 
-**6.** Encaixe as rodas do Learnbotics nos Flanges e fixe cada roda utilizando 8 Parafusos Allen de cabeça cilíndrica #3-48 1/2''. Encaixe também o Chassi2 (roxo) em cima do Chassi1, como na imagem.
+**6.** Encaixe as rodas do Learnbotics nos Flanges e fixe cada roda utilizando 4 Parafusos Allen de cabeça cilíndrica #3-48 1/2''. Encaixe também o Chassi2 (roxo) em cima do Chassi1, como na imagem.
 
 ![Imgur](https://i.imgur.com/M1gd5xq.jpg)
 
