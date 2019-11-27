@@ -6,18 +6,19 @@ Se você acompanhou um pouco do nosso trabalho e decidiu adquirir o maravilhoso 
 O número de componentes do kit é grande, então segue a lista e confere se está tudo aí!
 
 * 2 Servomotores Dynamixel MX-28
-* 3 Chassis (1, 2 e 3 especificados a seguir)
-* 1 Capa do robô
-* 2 Suporte para os Servomotores
-* 2 Rodas traseiras
+* 3 Chassis (1, 2 e 3 especificados a seguir)*
+* 1 Capa do robô*
+* 2 Suporte para os Servomotores*
+* 2 Rodas traseiras*
 * 2 Flanges Dynamixel
-* 1 Esfera de 15mm
-* 1 "EmpurraEsfera"
-* 1 "SeguraEsfera"
+* 1 Esfera de 15mm*
+* 1 "EmpurraEsfera"*
+* 1 "SeguraEsfera"*
 * 1 Raspberry Pi
 * 1 Webcam
-* 1 Bateria Inspired Energy
-* 2 Conversores DC-DC
+* 1 Bateria Inspired Energy 14,4V Nominal
+* 1 Conversor DC-DC LM2596
+* 1 Conversor DC-DC XL6019
 * 12 Porcas M2.5
 * 2 Porcas M3
 * 16 Parafusos de cabeça escareada M2.5 de 12mm
@@ -27,6 +28,8 @@ O número de componentes do kit é grande, então segue a lista e confere se est
 * 2 Parafusos Allen de cabeça escareada M3 de 6mm
 * 8 Parafusos Allen de cabeça cilíndrica M2.5 de 4mm
 
+*Componentes fabricados em impressora 3D, arquivo STL disponível no repositório.
+ 
 Com os itens em mãos, vamos iniciar a montagem.
 
 **1.** Inicie a montagem do Learnbotics encaixando os Dynamixels MX 28 nos seus suportes e fixando-os com 4 Parafusos de cabeça escareada de 12mm e 4 Porcas M2.5 para cada. Encaixe também os Flanges Dynamixel-Roda nos eixos dos Dynamixels e use os 2 Parafusos Allen de cabeça cilíndrica #3-48 7/16'' pra fixa-los.
