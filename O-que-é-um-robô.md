@@ -12,7 +12,7 @@ Figura 1: ASIMO.
 </p>
 </sub>
 <p align="center">
-  <img width="500" height="490" src="https://raw.githubusercontent.com/vitinhorez/learnbotics_monografia/rev/ref_teo/Figures/figura1refbot.png">
+  <img width="640" height="497" src="https://i.imgur.com/n9ka2hD.png">
 </p>
 
 # Uma breve explicação do funcionamento de sistemas robóticos
@@ -25,7 +25,7 @@ Figura 2: Componentes e controle de robôs.
 </p>
 </sub>
 <p align="center">
-  <img width="700" height="300" src="https://raw.githubusercontent.com/vitinhorez/learnbotics_monografia/rev/ref_teo/Figures/figura2refbot.png">
+  <img width="577" height="211" src="https://i.imgur.com/5hkeP7E.png">
 </p>
 
 Percebe-se, a partir da Figura 02 que, em sistemas robóticos, existem atuadores e sensores. Atuadores podem ser citados como sistemas que possuem a capacidade de exercer atuação mecânica para o robô, como o exemplo dos servo-motores. Sensores são transmissores que recebem determinado dado e emitem sinais analógicos ou digitais para o computador central, possibilitando o controle de um sistema robótico.
