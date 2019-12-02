@@ -23,7 +23,7 @@ Figura 01: Visão da câmera - Piloto automático.
 </sub>
 
 <p align="center">
-  <img width="600" height="350" src="https://i.imgur.com/aA7Lodx.jpg">
+  <img width="981" height="552" src="https://i.imgur.com/aA7Lodx.jpg">
 </p>
 
 # O que são navegação e mapeamento:
@@ -36,7 +36,7 @@ Figura 02: Mapa topológico de um layout de escritório.
 </p>
 </sub>
 <p align="center">
-  <img width="400" height="250" src="https://i.imgur.com/GdjjBid.png">
+  <img width="400" height="220" src="https://i.imgur.com/GdjjBid.png">
 </p>
 * Métricos: modelo que representa o ambiente físico em detalhes. A representação do ambiente é normalmente feita através de um plano dividido em células de tamanhos iguais, que também é chamada de grade, que pode ser visto na figura 03. Desta maneira, cada célula representa uma parte do espaço físico.
 <sub>
