@@ -186,7 +186,7 @@ Figura 4: Condicional da receita do ovo frito.
 
 Como pode ser visto o fluxo da receita segue até encontrar as condicionais: 1. a borda estar ligeiramente dourada; 2. a gema estar cozida. Caso algumas das condições não seja atendida o fluxo retorna para o comando de fritar o ovo, até que ambas as condições sejam atendidas, assim,  indicando que há uma repetição neste algoritmo.
 
-  ## d. Laços de repetição:
+  ## d. Estrutura de Dados:
 
 Até então foi visto apenas variáveis simples, de apenas uma dimensão, porém existem problemas em que a variável simples não é o suficiente para resolver-los. Imagine um estacionamento de um shopping center, e que cada carro estacionado seja uma variável,  a quantidade de variáveis seria enorme, tornando inviável o algoritmo.
 
